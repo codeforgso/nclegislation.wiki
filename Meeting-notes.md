@@ -13,7 +13,7 @@ _Meeting: Anita, Nick & Jordan Green_
 ###Possible overlaps:
 - Financing by issue tag vs bill sponsored by vs votes
 
-##First steps:
+###First steps:
 - CfG: scrape data from Triad City Beat project
 - CfG: find data source from NCGA/other
 - CfG: build a tool for everyone that lets users create visualizations
